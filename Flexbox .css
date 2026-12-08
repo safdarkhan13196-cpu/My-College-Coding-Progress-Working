@@ -1,0 +1,231 @@
+/* COMMON */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: whitesmoke;
+}
+
+
+/* HEADER */
+.header {
+    background-color: #101a30;
+    height: 42px;
+    padding: 10px 30px;
+}
+
+#my {
+    color: white;
+    font-size: larger;
+    font-weight: bold;
+}
+
+#site {
+    color: skyblue;
+    font-size: larger;
+    font-weight: bold;
+}
+
+.account {
+    float: right;
+    color: white;
+    font-size: small;
+    padding: 5px;
+}
+
+.account span {
+    margin-left: 15px;
+}
+
+
+/* NAVIGATION */
+.navbar {
+    background-color: white;
+    height: 50px;
+    border-bottom: 1px solid lightgrey;
+}
+
+.navbar span {
+    display: inline-block;
+    padding: 17px 20px;
+    color: darkslategrey;
+}
+
+.navbar .active {
+    color: blue;
+    border-bottom: 3px solid blue;
+}
+
+
+/* SIDEBAR AND MAIN ROW */
+.layout {
+    display: flex;
+    align-items: stretch;
+}
+
+
+/* SIDEBAR */
+.sidebar {
+    width: 240px;
+    min-height: 670px;
+    background-color: #1e293b;
+    color: white;
+    flex-shrink: 0;
+}
+
+.sidebar h3 {
+    font-size: small;
+    font-weight: normal;
+    color: lightgrey;
+    padding: 10px 20px;
+    margin-top: 15px;
+}
+
+.sidebar ul {
+    padding: 0;
+    margin-top: 25px;
+}
+
+.sidebar li {
+    list-style: none;
+    padding: 14px 25px;
+    margin-bottom: 5px;
+}
+
+.sidebar li:first-child {
+    background-color: #203c68;
+    border-left: 3px solid skyblue;
+}
+
+
+/* MAIN CONTENT */
+.main {
+    flex: 1;
+    min-width: 0;
+    padding: 25px 30px;
+    background-color: #f7f9fc;
+}
+
+.main h1 {
+    font-size: 26px;
+    margin-top: 10px;
+    color: #17263c;
+}
+
+.intro {
+    color: slategray;
+    margin-bottom: 30px;
+}
+
+
+/* CARDS */
+.card-area {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 190px;
+    min-height: 105px;
+    padding: 18px;
+    background-color: white;
+    border: 1px solid #dce2eb;
+    border-radius: 10px;
+}
+
+.card h3 {
+    margin-top: 5px;
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+.card p {
+    color: slategray;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* ABOUT BOX */
+.about {
+    background-color: white;
+    border: 1px solid #dce2eb;
+    border-radius: 10px;
+    padding: 22px;
+    margin-top: 30px;
+}
+
+.about h3 {
+    margin-top: 5px;
+}
+
+.about p {
+    color: slategray;
+    line-height: 1.5;
+}
+
+.about ul {
+    padding-left: 20px;
+    color: slategray;
+}
+
+.about li {
+    margin-bottom: 8px;
+}
+
+
+/* FOOTER */
+.footer {
+    background-color: #101a30;
+    padding: 12px 30px;
+    min-height: 20px;
+    overflow: hidden;
+}
+
+.copyright {
+    float: left;
+    color: lightgrey;
+    font-size: small;
+}
+
+.footer-links {
+    float: right;
+}
+
+.footer-links span {
+    color: white;
+    font-size: small;
+    margin-left: 20px;
+}
+
+
+/* MOBILE SCREEN */
+@media screen and (max-width: 700px) {
+
+    .layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+    }
+
+    .main {
+        padding: 20px;
+    }
+
+    .card-area {
+        flex-direction: column;
+    }
+
+    .card {
+        width: auto;
+    }
+
+    .footer-links {
+        float: none;
+        margin-top: 15px;
+    }
+
+}
