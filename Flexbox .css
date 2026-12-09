@@ -37,17 +37,22 @@ body {
 }
 
 
+
 /* NAVIGATION */
 .navbar {
     background-color: white;
     height: 50px;
     border-bottom: 1px solid lightgrey;
+    display: flex;
+    align-items: stretch;
 }
 
 .navbar span {
-    display: inline-block;
-    padding: 17px 20px;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
     color: darkslategrey;
+    box-sizing: border-box;
 }
 
 .navbar .active {
