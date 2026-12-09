@@ -1,129 +1,229 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MySite</title>
-</head>
-<body style="margin: 0px; padding: 0px; font-family: Arial, Helvetica, sans-serif; background: #f6f7f9;">
-    <div>
-    <div style="height: 45px; background: #131e36; width: 100%;">
-     <div style="float: left; color: white; font-weight: 800; font-size: 18px; line-height: 45px; padding-left: 15px;">
-         My<span style="color: #4a90e2;">Site</span>
-     </div>
+<!DOCTYPE html>  <html lang="en">  <head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>MySite Dashboard</title>  
+</head>  <body style="margin:0; font-family:Arial; background-color:whitesmoke;">  <!-- HEADER -->  
+<div style="background-color:#101a30; height:42px; padding:10px 30px;">  
 
-     <div style="float: right; line-height: 45px; padding-right: 15px; font-size: 14px;">
-      <a href="#" style="color: #a0aec0; text-decoration: none; margin-right: 12px;">Login</a>
-      <a href="#" style="color: #a0aec0; text-decoration: none; ">Sign Up</a>
-     </div>
+    <span style="color:white; font-size:larger; font-weight:bold;">  
+        My  
+    </span>  
 
-    </div>
-    <div style="background: white; width: 100%; border-bottom: 1px solid white; height: 35px;">
-        <div style="float: left; padding: 10px 18px; font-size: 13px; color: #64748b; font-weight: bold;">
-            <span style="border-bottom: 3px solid blue; color:rgb(86, 86, 235)"> Home </span> 
-        </div>
+    <span style="color:skyblue; font-size:larger; font-weight:bold;">  
+        Site  
+    </span>  
 
-        <div style="float: left; padding: 10px 18px; font-size: 13px; color: #64748b;">Products</div>
+    <span style="float:right; color:white; font-size:small; padding:8px;">  
+        Login  
+    </span>  
 
-        <div style="float: left; padding: 10px 18px; font-size: 13px; color: #64748b;">Services</div>
+    <span style="float:right; color:white; font-size:small; padding:8px;">  
+        Sign Up  
+    </span>  
 
-        <div style="float: left; padding: 10px 18px; font-size: 13px; color: #64748b;">Blog</div>
+</div>  
 
-        <div style="float: left; padding: 10px 18px; font-size: 13px; color: #64748b;">About</div>
+<!-- NAVIGATION BAR -->
+<div style="background-color:white; height:50px; border-bottom:1px solid lightgrey; 
+    display:flex; align-items:stretch;">
 
-        <div style="float: left; padding: 10px 18px; font-size: 13px; color: #64748b;">Contact</div>
+    <span style="display:flex; align-items:center; padding:0 20px;
+        color:blue; border-bottom:3px solid blue; box-sizing:border-box;">
+        Home
+    </span>
 
-        <div style="clear: both;"> </div>
-    </div>
-         <div style="width: 100%;">
-            <div style="float: left; width: 15%; min-height: 500px; background: #131e36;">
-                <div style="font-size: 12px; padding: 15px 12px 10px; color: gray; letter-spacing: 2px; font-weight: bold;"> <b> MENU </b> </div>
+    <span style="display:flex; align-items:center; padding:0 20px;">
+        Products
+    </span>
 
-                <div style="color: lightgray; padding: 9px 12px; font-size: 12px; background: #274472; border-left: 3px solid rgb(24, 177, 238);">&#128193; <b> Dashboard </b> </div>
+    <span style="display:flex; align-items:center; padding:0 20px;">
+        Services
+    </span>
 
-                <div style="color: lightgray; padding: 9px 12px; font-size: 12px;"> &#128202;Analytics</div>
+    <span style="display:flex; align-items:center; padding:0 20px;">
+        Blog
+    </span>
 
-                <div style="color: lightgray; padding: 9px 12px; font-size: 12px;"> &#128193;Projects</div>
+    <span style="display:flex; align-items:center; padding:0 20px;">
+        About
+    </span>
 
-                <div style="color: lightgray; padding: 9px 12px; font-size: 12px;"> &#128101;Team</div>
+    <span style="display:flex; align-items:center; padding:0 20px;">
+        Contact
+    </span>
 
-                <div style="color: lightgray; padding: 9px 12px; font-size: 12px;"> &#9881;Setting</div>
+</div>
 
-                <div style="color: lightgray; padding: 9px 12px; font-size: 12px;"> &#128196;Documents</div>
+<!-- SIDEBAR AND MAIN CONTENT -->  
+<div style="display:flex; min-height:670px;">  
 
-                <div style="color: lightgray; padding: 9px 12px; font-size: 12px;"> &#128276;Notifications</div>
+    <!-- SIDEBAR -->  
+    <div style="width:240px; flex-shrink:0; background-color:#1e293b; color:white;">  
+
+        <h3 style="font-size:small; font-weight:normal; color:lightgrey;
+            padding:10px 20px;">  
+            MENU  
+        </h3>  
+
+        <ul style="padding:0; margin-top:25px;">  
+
+            <li style="list-style:none; padding:14px 25px; background-color:#203c68; 
+                border-left:3px solid skyblue;">  
+                🏠 Dashboard  
+            </li>  
+
+            <li style="list-style:none; padding:14px 25px;">  
+                📊 Analytics  
+            </li>  
+
+            <li style="list-style:none; padding:14px 25px;">  
+                📁 Projects  
+            </li>  
+
+            <li style="list-style:none; padding:14px 25px;">  
+                🫂 Team  
+            </li>  
+
+            <li style="list-style:none; padding:14px 25px;">  
+                ⚙️ Settings  
+            </li>  
+
+            <li style="list-style:none; padding:14px 25px;">  
+                📝 Documents  
+            </li>  
+
+            <li style="list-style:none; padding:14px 25px;">  
+                🔔 Notifications  
+            </li>  
+
+        </ul>  
+
+    </div>  
+
+
+    <!-- MAIN CONTENT -->  
+    <div style="flex:1; min-width:0; padding:25px 30px; background-color:#f7f9fc;">  
+
+        <h1 style="font-size:26px; color:#17263c; margin-top:10px;">  
+            Welcome to the Dashboard  
+        </h1>  
+
+        <p style="color:slategrey; margin-bottom:30px;">  
+            This is a sample layout with header, horizontal navigation,  
+            vertical sidebar menu, main content, and footer.  
+        </p>  
+
+
+        <!-- THREE CARDS -->  
+        <div style="display:flex; gap:18px; flex-wrap:wrap;">  
+
+            <div style="width:190px; min-height:105px; padding:18px; background-color:white; 
+                border:1px solid lightgrey; border-radius:10px;">  
+
+                <h3>Card One</h3>  
+
+                <p style="color:slategrey; font-size:14px; line-height:1.6;">  
+                    Quick overview of key metrics and recent activity in your workspace.  
+                </p>  
+
             </div>  
 
-            <div style="float: left; background: whitesmoke; width: 85%; min-height: 500px;">
-                <div style="padding: 18px 20px;">
-                 <div style="font-size: 18px; font-weight: 800px; color: rgb(0, 0, 0); margin-bottom: 8px; font-weight: bold;">Welcome to the Dashboard</div>
 
-                 <div style="font-size: 11px; color: slategray; margin-bottom: 18px;">This is a sample layout with header, horizontal navigation, vertical sidebar menu, main content, and footer.</div>
-                </div>
+            <div style="width:190px; min-height:105px; padding:18px; background-color:white; 
+                border:1px solid lightgrey; border-radius:10px;">  
+
+                <h3>Card Two</h3>  
+
+                <p style="color:slategrey; font-size:14px; line-height:1.6;">  
+                    Manage projects, track progress, and collaborate with your team.  
+                </p>  
+
+            </div>  
 
 
-                <div style="width: 100%; margin-left:20px">
-                    <div style="float: left; width: 200px; background: white; border: 1px solid lightgray; border-radius: 6px; padding: 14px; margin-right: 2%; box-sizing: border-box;">
-                    <div style="font-size: 14px; font-weight: bold; margin-bottom: 8px; color: black;"> Card One </div>
+            <div style="width:190px; min-height:105px; padding:18px; background-color:white; 
+                border:1px solid lightgrey; border-radius:10px;">  
 
-                    <div style="font-size: 14px; color: slategray;">Quick overview of key metrics and recent activity in your workspace</div>
-                </div>
+                <h3>Card Three</h3>  
 
-                   <div style="float: left; width: 200px; background: white; border: 1px solid lightgray; border-radius: 6px; padding: 14px; margin-right: 2%; box-sizing: border-box;">
-                    <div style="font-size: 14px; font-weight: bold; margin-bottom: 8px; color: black;">Card Two</div>
+                <p style="color:slategrey; font-size:14px; line-height:1.6;">  
+                    View reports, export data, and customize your dashboard views.  
+                </p>  
 
-                    <div style="font-size: 14px; color: slategray;">Manage projects, track progress, and collaborate with your team.</div>
-                </div>
+            </div>  
 
-                    <div style="float: left; width: 200px; background: white; border: 1px solid lightgray; border-radius: 6px; padding: 14px; margin-right: 2%; box-sizing: border-box;">
-                    <div style="font-size: 14px; font-weight: bold; margin-bottom: 8px; color: black;"> Card Three </div>
+        </div>  
 
-                    <div style="font-size: 14px; color: slategray;">View reports, export data, and customize your dashboard views.</div>
 
-                    <div style="clear: both;"></div>
-            </div>
-            </div>
+        <!-- ABOUT SECTION -->  
+        <div style="background-color:white; border:1px solid lightgrey; border-radius:10px; 
+            padding:22px; margin-top:30px;">  
 
-            <div style="clear: both; width: 92%; background: white; border: 1px solid lightgray; border-radius: 8px; padding: 22px 20px; margin-top:125px; margin-left:20px;">
-                    <div style="font-size: 18px; font-weight: bold; margin-bottom: 12px; color: black;">About This Layout</div>
+            <h3>About This Layout</h3>  
 
-                    <div style="font-size: 14px; margin-bottom: 14px; color: slategrey;">The page uses a classic admin / dashboard structure:</div>
+            <p style="color:slategrey;">  
+                The page uses a classic admin / dashboard structure:  
+            </p>  
 
-                    <ul style="margin: 0 0 0 14px; padding: 0; ">
-                        <li style="font-size: 14px; color: dimgray;"><b>Header</b>
-                            -logo abd user action </li>
+            <ul style="padding-left:20px; color:slategrey;">  
 
-                        <li style="font-size: 14px; color: dimgray;"><b>Horizontal navigation </b> - primary site links</li>
+                <li style="margin-bottom:8px;">  
+                    <b>Header</b> - logo and user actions  
+                </li>  
 
-                        <li style="font-size: 14px; color: dimgray;"> 
-                            <b>Vertical menu</b> - secondary / section navigation 
-                        </li>
-                        <li style="font-size: 14px; color: dimgray;"> 
-                            <b>Main content</b> - flexible area for your page content
-                        </li>
-                        
-                        <li style="font-size: 14px; color: dimgray;">
-                                <b> Footer </b>
-                                - copyright and secondary links
-                        </li>
-                    </ul>
-                    
-                    <div style="font-size: 14px; color: slategray; margin-top: 16px;">The layout is fully responsive and collapses the sidebar on smaller screens. 
-                         </div>
-                    
-        </div>
-        </div>
-        <div style="background: #131e36; height: 40px; padding: 0 19px; margin-top:132px; clear: both; width: auto;">
-                        <div style="float: left; font-size: 12px; color: lightslategray; margin-top: 12px;">&#169; 2026 MySite. All rights reserved.</div>
-                        <div style="float: right; font-size: 12px; margin-top:12px;">
-                            <span style="margin-left: 13px; color: lightslategrey;">Privacy</span>
-                            <span style="margin-left: 13px; color: lightslategrey;">Terms     </span>
-                            <span style="margin-left: 13px; color: lightslategrey;">Help</span>
-                            <span style="margin-left: 13px; color: lightslategrey;">Contact</span>
-                        </div>
-                            
-                    </div>
+                <li style="margin-bottom:8px;">  
+                    <b>Horizontal navigation</b> - primary site links  
+                </li>  
 
-                    </div>
-</body>
+                <li style="margin-bottom:8px;">  
+                    <b>Vertical menu</b> - secondary / section navigation  
+                </li>  
+
+                <li style="margin-bottom:8px;">  
+                    <b>Main content</b> - flexible area for your page content  
+                </li>  
+
+                <li style="margin-bottom:8px;">  
+                    <b>Footer</b> - copyright and secondary links  
+                </li>  
+
+            </ul>  
+
+            <p style="color:slategrey;">  
+                <b>The layout is fully responsive and collapses the sidebar on smaller screens.</b>  
+            </p>  
+
+        </div>  
+
+    </div>  
+
+</div>  
+
+
+<!-- FOOTER -->  
+<div style="background-color:#101a30; padding:12px 30px; min-height:20px; overflow:hidden;">  
+
+    <span style="float:left; color:lightgrey; font-size:small;">  
+        © 2026 MySite. All rights reserved.  
+    </span>  
+
+    <span style="float:right; color:white; font-size:small; margin-left:20px;">  
+        Contact  
+    </span>  
+
+    <span style="float:right; color:white; font-size:small; margin-left:20px;">  
+        Help  
+    </span>  
+
+    <span style="float:right; color:white; font-size:small; margin-left:20px;">  
+        Terms  
+    </span>  
+
+    <span style="float:right; color:white; font-size:small; margin-left:20px;">  
+        Privacy  
+    </span>  
+
+</div>
+
+</body>  
 </html>
